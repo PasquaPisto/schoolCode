@@ -1,0 +1,10 @@
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\bin\Debug\CarGUI_new.exe.config
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\bin\Debug\CarGUI_new.exe
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\bin\Debug\CarGUI_new.pdb
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\obj\Debug\CarGUI_new.csproj.AssemblyReference.cache
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\obj\Debug\CarGUI_new.Form1.resources
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\obj\Debug\CarGUI_new.Properties.Resources.resources
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\obj\Debug\CarGUI_new.csproj.GenerateResource.cache
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\obj\Debug\CarGUI_new.csproj.CoreCompileInputs.cache
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\obj\Debug\CarGUI_new.exe
+C:\Users\pasqu\source\repos\CarGUI_new\CarGUI_new\obj\Debug\CarGUI_new.pdb
